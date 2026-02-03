@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="#">Glenn</a>
+
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="btn" id="themeBtn" type="button">Toggle theme</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>My first working website 🚀</h1>
+          <p>
+            This is a clean starter site using only HTML, CSS, and JavaScript.
+            We’ll grow it step by step.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">See my projects</a>
+            <a class="btn ghost" href="#contact">Contact me</a>
+          </div>
+
+          <div class="card stats">
+            <div>
+              <div class="stat-number" id="visitCount">0</div>
+              <div class="stat-label">Visits (this browser)</div>
+            </div>
+            <div>
+              <div class="stat-number" id="todayDate">—</div>
+              <div class="stat-label">Today</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About</h2>
+          <p>
+            Write a short intro here. Example: “I build Salesforce solutions and
+            I’m learning web development.”
+          </p>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>Projects</h2>
+
+          <div class="grid">
+            <article class="card">
+              <h3>Project One</h3>
+              <p>A short description of what it does.</p>
+              <a class="link" href="#" onclick="return false;">View</a>
+            </article>
+
+            <article class="card">
+              <h3>Project Two</h3>
+              <p>Another quick description.</p>
+              <a class="link" href="#" onclick="return false;">View</a>
+            </article>
+
+            <article class="card">
+              <h3>Project Three</h3>
+              <p>More ideas go here.</p>
+              <a class="link" href="#" onclick="return false;">View</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Contact</h2>
+
+          <form class="card form" id="contactForm">
+            <label>
+              Name
+              <input name="name" placeholder="Your name" required />
+            </label>
+
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="Say hi 👋" required></textarea>
+            </label>
+
+            <button class="btn primary" type="submit">Send</button>
+            <p class="muted" id="formStatus"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>© <span id="year"></span> Glenn • Built from scratch</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
